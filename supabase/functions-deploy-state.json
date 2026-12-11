@@ -1,0 +1,13 @@
+{
+  "projectId": "50124521",
+  "functions": {
+    "stripe-checkout": {
+      "hasChanged": true,
+      "hash": "7363b21753db6ac0b2e7c5d1a4f980eb3d9d492b0eebd9adc2848254ade2c954"
+    },
+    "stripe-webhook": {
+      "hasChanged": true,
+      "hash": "74d9dc747c7cf7601ceca8747b99ec10fe223b1bcf7e2796b46af21dbb8f83b7"
+    }
+  }
+}
